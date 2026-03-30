@@ -1,6 +1,5 @@
 🧪 Caso de Teste: Login com sucesso
 
-ID: CT-001
 Título: Login com credenciais válidas
 Prioridade: Alta
 Tipo: Funcional
