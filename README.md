@@ -1,29 +1,29 @@
 🧪 Caso de Teste: Login com sucesso
 
-Título: Login com credenciais válidas
-Prioridade: Alta
-Tipo: Funcional
+<br>Título: Login com credenciais válidas
+<br>Prioridade: Alta
+<br>Tipo: Funcional
 
 📋 Pré-condições
 <br>Usuário já cadastrado no sistema
 <br>Estar na página de login (/login)
 
 🧾 Dados de teste
-Email: test@example.com
-Senha: 12345
+<br>Email: teste@teste.com
+<br>Senha: 12345
 
 🔄 Passos
-Acessar a página de login
-Preencher o campo de email com um valor válido
-Preencher o campo de senha com um valor válido
-Clicar no botão "Entrar"
+<br>Acessar a página de login
+<br>Preencher o campo de email com um valor válido
+<br>Preencher o campo de senha com um valor válido
+<br>Clicar no botão "Entrar"
 
 ✅ Resultado esperado
-Usuário é redirecionado para /home
-Exibe mensagem de boas-vindas
-Sessão do usuário é iniciada com sucesso
+<br>Usuário é redirecionado para /home
+<br>Exibe mensagem de boas-vindas
+<br>Sessão do usuário é iniciada com sucesso
 
 ❌ Critério de falha
-Não redireciona corretamente
-Exibe mensagem de erro indevida
-Elementos não carregam
+<br>Não redireciona corretamente
+<br>Exibe mensagem de erro indevida
+<br>Elementos não carregam
