@@ -5,8 +5,8 @@ Prioridade: Alta
 Tipo: Funcional
 
 📋 Pré-condições
-Usuário já cadastrado no sistema
-Estar na página de login (/login)
+<br>Usuário já cadastrado no sistema
+<br>Estar na página de login (/login)
 
 🧾 Dados de teste
 Email: test@example.com
